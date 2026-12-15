@@ -77,4 +77,4 @@ python -m unittest -v
 ## Примечания
 
 - Папки `data`, `result` и `validation` исключены из git через `.gitignore`. Данные соревнования публиковать нельзя.
-# Mamo-kaggle
+
