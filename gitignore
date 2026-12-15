@@ -1,0 +1,13 @@
+# Файлы соревнования и результаты запусков
+data/
+result/
+validation/
+*.csv
+*.zip
+evaluate_sku*.py
+
+# Локальные файлы
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
