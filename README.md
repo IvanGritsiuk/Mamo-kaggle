@@ -62,7 +62,7 @@ python validate.py
 - `validation/metrics.csv` — WAPE, медиана MASE и доля товаров с MASE < 1 для каждой даты и каждого способа прогноза;
 - `validation/validation_YYYY-MM.csv` — прогнозы для каждой даты в формате, который принимает `evaluate_sku.py`.
 
-Для проверки прошлой зимы положите `evaluate_sku.py` из задания в `data` и выполните:
+Для проверки прошлой зимы положите `evaluate_sku.py` в `data` и выполните:
 
 ```bash
 python data/evaluate_sku.py --train data/train.csv --submission validation/validation_2020-11.csv --cutoff 2020-11
