@@ -15,7 +15,6 @@
 ```
 forecast.py            прогноз и запись submission.csv
 validate.py            проверка на 13 прошлых датах
-test_forecast.py       автоматические тесты формул и логики прогноза
 sales_forecast.ipynb   тот же прогноз представленный в виде Jupyter-ноутбука
 requirements.txt       версии библиотек
 data/                  исходные файлы (создаётся вручную, в git не попадает)
@@ -66,15 +65,7 @@ python validate.py
 python data/evaluate_sku.py --train data/train.csv --submission validation/validation_2020-11.csv --cutoff 2020-11
 ```
 
-## 5. Тесты
-
-```bash
-python -m unittest -v
-```
-
-Тесты проверяют формулы WAPE и MASE на примерах с заранее известным ответом, а также логику прогноза: постоянный спрос, новые и неактивные товары, отрицательные значения, сопоставление `id`, запись файла и независимость прогноза от будущих месяцев. Сверку с официальным расчётом делает `evaluate_sku.py`.
-
 ## Примечания
 
 - Папки `data`, `result` и `validation` исключены из git через `.gitignore`. Данные соревнования публиковать нельзя.
-
+  
