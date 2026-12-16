@@ -33,7 +33,7 @@ validation/            прогнозы и метрики проверки (со
 ## 2. Установка
 
 ```bash
-python3.12 -m venv .venv
+python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
